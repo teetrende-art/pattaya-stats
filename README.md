@@ -39,7 +39,7 @@ git remote add origin https://github.com/teetrende-art/pattaya-stats.git
 git push -u origin main
 ```
 
-Then enable Pages in the repository settings: Source = `main`, Folder = `/ (root)`. The live URL is the GitHub Pages URL for the repository.
+GitHub Pages is enabled for this repository from the `main` branch root (Source = `main`, Folder = `/ (root)`). The live URL is:
 
 To update, edit files, commit, and push. GitHub Pages rebuilds automatically.
 
