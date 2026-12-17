@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teetrende-art.github.io/pattaya-stats/sitemap.xml

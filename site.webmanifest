@@ -1,0 +1,17 @@
+{
+  "name": "Pattaya Real Stats",
+  "short_name": "Pattaya Stats",
+  "description": "Real Pattaya tourism data, costs and places to visit.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#d10b43",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
